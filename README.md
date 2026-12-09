@@ -1,9 +1,9 @@
 # Hello World CRUD — Spring Boot + H2 (disk)
 
-> ⏱ **Podsumowanie działań** — projekt wygenerowany automatycznie **w ok. 6 minut** (2026-12-09, 22:59–23:05):
-> - ✍️ wygenerowanie kodu (backend + frontend + konfiguracja): **~3 min** (16 plików)
-> - 🔨 zbudowanie (Maven) i naprawa seedowania danych: **~1 min**
-> - 🧪 uruchomienie i testy na żywo (CRUD, walidacja 400, brak zasobu 404, trwałość danych po restarcie): **~2 min**
+> ⏱ **Podsumowanie działań** — od pierwszej komendy do opublikowanego produktu: **~14 minut** (2026-12-09, 22:58–23:12):
+> - ✍️ wygenerowanie kodu (backend + frontend + konfiguracja): **~3 min** (16 plików) — 22:59–23:02
+> - 🔨 zbudowanie (Maven), naprawa seedowania danych i testy na żywo (CRUD, walidacja 400, 404, trwałość danych po restarcie): **~6 min** — 23:02–23:05 (do tego ~2 min rozmowy/konfiguracji przed startem)
+> - 🚀 konfigurowalne API + CORS, repo GitHub, publikacja na GitHub Pages: **~7 min** — 23:05–23:12
 
 Projekt zgodny z zasadami czystego kodu i **architekturą 3-warstwową**:
 

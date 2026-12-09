@@ -1,0 +1,37 @@
+spring:
+  application:
+    name: hello-world-app
+
+  datasource:
+    # H2 w trybie plikowym - dane zapisywane na dysku (katalog ./data obok projektu)
+    url: jdbc:h2:file:./data/hellodb;AUTO_SERVER=TRUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    # data.sql wykona się PO utworzeniu tabel przez Hibernate
+    defer-datasource-initialization: true
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+server:
+  port: 8080
+
+app:
+  cors:
+    # Origin strony na GitHub Pages (podmien po publikacji na wlasciwy adres)
+    allowed-origins: "*"
+
+logging:
+  level:
+    org.hibernate.SQL: debug

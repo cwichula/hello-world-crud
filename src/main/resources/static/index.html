@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CRUD wiadomości - Spring Boot + H2">
+    <title>Wiadomości — CRUD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header class="app-header">
+            <h1>📝 Wiadomości</h1>
+            <p class="subtitle">Lista zapisana w bazie danych H2 (tryb dyskowy)</p>
+            <p class="generation-note">Projekt wygenerowany automatycznie w ~6 minut · 09.12.2026</p>
+        </header>
+
+        <section class="card" aria-labelledby="form-title">
+            <h2 id="form-title" class="card-title" data-form-mode>Dodaj wiadomość</h2>
+            <form id="message-form" novalidate>
+                <input type="hidden" id="message-id">
+                <div class="form-row">
+                    <label for="message-content" class="sr-only">Treść wiadomości</label>
+                    <input
+                        type="text"
+                        id="message-content"
+                        name="content"
+                        placeholder="Wpisz treść wiadomości, np. Hello World"
+                        maxlength="255"
+                        autocomplete="off"
+                        required>
+                    <button type="submit" id="submit-btn" class="btn btn-primary">Zapisz</button>
+                    <button type="button" id="cancel-btn" class="btn btn-ghost hidden">Anuluj</button>
+                </div>
+                <p id="form-error" class="form-error hidden" role="alert"></p>
+            </form>
+        </section>
+
+        <section class="card" aria-labelledby="list-title">
+            <div class="list-header">
+                <h2 id="list-title" class="card-title">Lista wiadomości</h2>
+                <button id="reload-btn" class="btn btn-ghost btn-sm" type="button">⟳ Odśwież</button>
+            </div>
+            <p id="loading" class="loading">Wczytywanie…</p>
+            <ul id="message-list" class="message-list"></ul>
+            <p id="empty-state" class="empty-state hidden">Brak wiadomości — dodaj pierwszą powyżej 🚀</p>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        <p>Spring Boot · 3-warstwowa architektura · H2 (disk) · REST API <code>/api/messages</code></p>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
